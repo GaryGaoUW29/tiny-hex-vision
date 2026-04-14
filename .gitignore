@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Dataset and trained models
+data/
+*.pth
+*.pt
+
